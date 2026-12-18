@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-saferecover"
+version = "0.1.0"
+description = "Account recovery that is safe by default, for Django (race-safe codes, waiting period, this-wasn't-me, post-reset freeze)."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Abdulaziz Jadeer"}]
+license = {text = "Apache-2.0"}
+keywords = ["django", "password reset", "account recovery", "security", "race condition"]
+dependencies = ["Django>=4.2"]
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.1"]
+
+[tool.setuptools]
+packages = ["django_saferecover", "django_saferecover.management",
+            "django_saferecover.management.commands"]
+
+[project.urls]
+Homepage = "https://github.com/Alenezi-abdul/django-saferecover"
+Repository = "https://github.com/Alenezi-abdul/django-saferecover"
